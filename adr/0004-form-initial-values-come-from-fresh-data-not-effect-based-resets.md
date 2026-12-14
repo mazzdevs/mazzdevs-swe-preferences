@@ -23,4 +23,4 @@ That logic is hard to reason about and needs several tests (clean field, dirty f
 
 ## Example
 
-`GetDutchie/dutchie-nexus#3773`. `CustomerForm` gained a `useEffect`, a `useRef` and a `resetField('status', { defaultValue })` call to re-sync Status when the detail query updated, plus two tests. Once the detail page fetched fresh data before mounting the form, the effect had no reachable scenario and was removed along with its tests.
+A customer form gained a `useEffect`, a `useRef` and a `resetField('status', { defaultValue })` call to re-sync Status when the detail query updated, plus two tests. Once the detail page fetched fresh data before mounting the form, the effect had no reachable scenario and was removed along with its tests.

@@ -24,4 +24,4 @@ That hand-written copy has to match the server exactly, only covers changes made
 
 ## Example
 
-`GetDutchie/dutchie-nexus#3773` (NEXUS-1292, customer archive/restore). After a status change, the page patched `Status` and `StatusName` into every cached customer-detail query so a reopened profile would not submit a stale status, backed by tests of the patch. A reviewer pointed out that `refetchOnMount: 'always'` plus an `isFetchedAfterMount` gate in `detail-page.tsx` gives the form fresh data whoever changed the customer. The patch and its tests were deleted.
+A customer status-change flow patched the new status into every cached customer-detail query so a reopened profile would not submit a stale status, backed by tests of the patch. A reviewer pointed out that `refetchOnMount: 'always'` plus an `isFetchedAfterMount` gate on the detail page gives the form fresh data whoever changed the customer. The patch and its tests were deleted.
