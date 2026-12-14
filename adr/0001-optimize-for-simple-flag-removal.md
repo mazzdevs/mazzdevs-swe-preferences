@@ -26,4 +26,4 @@ Write the flagged change so that removing the flag is a mechanical delete, with 
 
 ## Example
 
-`GetDutchie/leaflogix#26825` (POS-22945). Two opt-in status methods each get a flag-on SQL constant. Original queries are unchanged. One `if` swaps the query. Cleanup deletes the `if`, the original query and the flag constant, and the new constant becomes the query.
+A backend change adds two opt-in status methods, each with a flag-on SQL constant. The original queries are unchanged, and one `if` swaps the query. Cleanup deletes the `if`, the original query and the flag constant, and the new constant becomes the query.
